@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" fill="none">
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2.2" fill="#004533" opacity=".33"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".58" stop-color="#fff"/><stop offset=".96" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="screen"><path fill="url(#fade)" d="M0 0h960v320H0z"/></mask>
+    <path id="bend" d="M-290 540V190A191 191 0 0 1-99-1H650"/>
+  </defs>
+  <path fill="url(#dots)" mask="url(#screen)" d="M0 0h960v320H0z"/>
+  <g transform="translate(453 3) rotate(-22)">
+    <use href="#bend" stroke="#004533" stroke-width="163"/>
+    <g stroke="#ebf4eb" stroke-width="1.5">
+      <path d="M-331 540V190A232 232 0 0 1-99-42H650M-290 540V190A191 191 0 0 1-99-1H650M-249 540V190A150 150 0 0 1-99 40H650M-372 540V190A273 273 0 0 1-99-83H650M-208 540V190A109 109 0 0 1-99 81H650"/>
+      <path d="M-206 190h-167M-206 182h-167" stroke-width="2"/>
+      <path d="M-372 202h12m-12 10h12m-12 10h12m-12 10h12m-12 10h12m-12 10h12m-12 10h12"/>
+    </g>
+    <g stroke="#ebf4eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-232 147l4-4v14M-273 146q3-6 8-2c4 5-8 9-8 13h10M-314 144q10-4 9 2-1 4-6 4 7-1 6 4-2 5-10 2M-349 143l-6 10h10m-3-7v11"/>
+    </g>
+    <path fill="#ebf4eb" d="m-359 264 8-14 8 14-8-4zm41 0 8-14 8 14-8-4zm41 0 8-14 8 14-8-4zm41 0 8-14 8 14-8-4z"/>
+  </g>
+</svg>

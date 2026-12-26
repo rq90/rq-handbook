@@ -1,0 +1,24 @@
+{
+  "name": "rq-handbook",
+  "version": "1.0.0",
+  "description": "RQ 幫助中心",
+  "scripts": {
+    "test": "npm run build && node test.mjs && node metrics-test.mjs",
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "markdown-it": "^15.2.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
