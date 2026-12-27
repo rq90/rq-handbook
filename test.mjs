@@ -106,7 +106,7 @@ try{
     32:['ios-pacereview-summary'],
     WebCalendarWeek:['web-calendar-week'],
     F76:['ios-edit-save','ios-edit-miles'],
-    F7:['ios-report-entry','android-report-entry','ios-mail-alert'],
+    F7:['web-contact-form','ios-report-entry','android-report-entry','ios-mail-alert'],
     F14:['ios-login-links','web-login'],
     F19:['ios-account-options','android-account-options','demo-change-email','demo-email-pending'],
     F20:['ios-account-links','ios-delete-notice','android-delete-notice','android-delete-confirm'],
@@ -202,6 +202,7 @@ try{
           )) result.push('support links: '+place)
         }
         const destinations={
+          F7:['https://www.runningquotient.com/site/contact'],
           F5:['https://apps.apple.com/tw/developer/perpetuum-online-corp/id1056011435','https://play.google.com/store/apps/details?id=com.runningquotient.runningquotient'],
           F42:['https://play.google.com/store/account/subscriptions','https://support.google.com/googleplay/answer/9818348?hl=zh-Hant&co=GENIE.Platform%3DAndroid']
         }[document.body.dataset.doc]
