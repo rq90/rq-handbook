@@ -202,7 +202,7 @@ try{
           )) result.push('support links: '+place)
         }
         const destinations={
-          F5:['https://apps.apple.com/tw/developer/perpetuum-online-corp/id1056011435','https://play.google.com/store/search?q=RunningQuotient&c=apps'],
+          F5:['https://apps.apple.com/tw/developer/perpetuum-online-corp/id1056011435','https://play.google.com/store/apps/details?id=com.runningquotient.runningquotient'],
           F42:['https://play.google.com/store/account/subscriptions','https://support.google.com/googleplay/answer/9818348?hl=zh-Hant&co=GENIE.Platform%3DAndroid']
         }[document.body.dataset.doc]
         if(destinations){
