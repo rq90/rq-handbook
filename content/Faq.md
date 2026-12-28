@@ -48,6 +48,8 @@ kind: "hub"
 ## 安排下一次訓練
 
 - [如何用自己的 AI 助理查課表、排課表？](MemberMcp.md)
+- [模擬開跑後可以關掉網頁嗎？怎麼回去接著看？](RaceSimulator.md)
+- [錯過衝線，怎麼重播最後 30 秒？](RaceSimulator.md)
 - [臺北馬和萬金石怎麼查路線和補給？](RaceSimulator.md)
 - [萬金石全馬的「瀏覽賽道」和「開始模擬」有什麼差別？](RaceSimulator.md)
 - [模擬成績榜需要登入才能看嗎？榜上會顯示哪個名字？](RaceSimulator.md)
