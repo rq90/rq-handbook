@@ -60,7 +60,7 @@ kind: "hub"
 
 ## 其他功能
 
-- [請自己的 AI 助理排課表、配對紀錄、看完成統計](MemberMcp.md)
+- [請自己的 AI 助理排課表、配對紀錄、看完成統計、查夜間 HRV](MemberMcp.md)
 - [其他白金會員功能](25.md)
 - [點「練習」後出現登入提示怎麼辦？](RaceSimulator.md)
 - [怎麼參加模擬成績榜、查看「我的公開最佳」或退出榜單？](RaceSimulator.md)
