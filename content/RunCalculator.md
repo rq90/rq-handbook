@@ -11,7 +11,7 @@ kind: "article"
 
 在 RQ App 點「訓練」→「工具」→「跑力計算器」。也可直接用網站的[跑力計算器](https://www.runningquotient.com/tools/runlevel-calculator)，不用登入就能試算。
 
-![Android 模擬範例，「跑力計算器」在「競賽跑力檢測」下方。](/images/android-tools-calculator.webp "xywh=0,1050,1080,700")
+![Android 版｜「跑力計算器」在「競賽跑力檢測」下方。](/images/android-tools-calculator.webp "xywh=0,1050,1080,700")
 
 ## 用一場 10 公里成績試算
 

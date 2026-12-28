@@ -23,7 +23,7 @@ kind: "article"
 2. 在「隱私權」選「公開(隱藏地圖)」。若整段都不想公開，請選「私人」。
 3. 按「儲存隱私權」，再打開同一段核對。若還想隱藏轉換區，請分別開啟 T1 和 T2 調整。
 
-![網站（示例紀錄）｜選好公開範圍後，按「儲存隱私權」。](/images/demo-sport-segment-privacy.webp)
+![網頁版｜選好公開範圍後，按「儲存隱私權」。](/images/demo-sport-segment-privacy.webp)
 
 跑步段的入口不同，請看[如何修改一筆跑步的公開範圍](RecordPrivacy.md)。
 

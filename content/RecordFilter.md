@@ -14,9 +14,9 @@ kind: "article"
 3. 先填一個條件。例如想找週末長跑，可以在「紀錄名稱」輸入「長跑」，其他欄位先留白。
 4. 點右上角放大鏡。在「篩選結果」核對日期、開始時間和距離，點卡片開啟[單筆紀錄](02.md)。
 
-![iPhone 模擬範例，從「紀錄名稱」輸入 5K，再選日期、距離或時間縮小範圍。](/images/ios-filter-form.webp)
+![iPhone 版｜從「紀錄名稱」輸入 5K，再選日期、距離或時間縮小範圍。](/images/ios-filter-form.webp)
 
-![iPhone 模擬範例，兩筆活動都叫「5K 晨跑」，可以看日期確認是哪一次。](/images/ios-filter-results.webp)
+![iPhone 版｜兩筆活動都叫「5K 晨跑」，可以看日期確認是哪一次。](/images/ios-filter-results.webp)
 
 ## 只記得大概的日期或距離
 
@@ -24,17 +24,17 @@ kind: "article"
 - **大概跑了 10 公里**　先看欄位上的[距離單位](DistanceUnit.md)。若是公里，可填最短距離 9、最長距離 11。iPhone 顯示英里時，10 公里約 6.21 英里，可用 6 到 6.5 英里試找。
 - **大概跑了一小時**　可設定最短時間 55 分鐘、最長時間 1 小時 5 分鐘。這裡填的是活動持續多久。
 
-![Android 模擬範例，只選「開始日期」後，點右上角放大鏡搜尋。](/images/android-month-filter.webp "xywh=0,142,1080,1130")
+![Android 版｜只選「開始日期」後，點右上角放大鏡搜尋。](/images/android-month-filter.webp "xywh=0,142,1080,1130")
 
-![Android 模擬範例，12 月 15 日有兩次跑步。可依時間和距離區分。](/images/android-month-results.webp "xywh=0,142,1080,1235")
+![Android 版｜12 月 15 日有兩次跑步。可依時間和距離區分。](/images/android-month-results.webp "xywh=0,142,1080,1235")
 
 ## 同樣填 4 到 6，兩支手機為什麼找到不同的跑步？
 
 先看「最短距離」和「最長距離」旁的單位。4 到 6 公里可以找到 5 公里的紀錄。4 到 6 英里則約為 6.44 到 9.66 公里，會找到 8 公里的跑步。
 
-![iPhone 模擬範例，距離欄標示「英里」。最短填 4，最長填 6。](/images/ios-filter-mi.webp)
+![iPhone 版｜距離欄標示「英里」。最短填 4，最長填 6。](/images/ios-filter-mi.webp)
 
-![iPhone 模擬範例，這筆 8 公里的晨間節奏跑顯示為 4.97 英里，落在篩選範圍內。](/images/ios-results-mi.webp)
+![iPhone 版｜這筆 8 公里的晨間節奏跑顯示為 4.97 英里，落在篩選範圍內。](/images/ios-results-mi.webp)
 
 ## 5 公里的跑步顯示 3.11 英里，為什麼篩選不到？
 

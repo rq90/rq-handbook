@@ -13,9 +13,9 @@ kind: "article"
 - **iPhone** 從 6.45.2 版起，點「紀錄權限」右側的文字就會彈出選單。選擇不同權限就會送出變更。只想確認目前的設定，看勾號的位置，再點選單外側關閉。
 - **網站** 登入後點右上角的會員名稱，選「設定」→「帳號設定」，在「預設紀錄權限」選擇公開範圍，按「更新」。
 
-![iPhone 版（示例帳號）｜目前勾選「公開」。要保留原設定，點選單外側即可。](/images/ios-account-picker.webp)
+![iPhone 版｜目前勾選「公開」。要保留原設定，點選單外側即可。](/images/ios-account-picker.webp)
 
-![網站示例｜「預設紀錄權限」有三個選項。選「公開(隱藏地圖)」時，其他人看不到路線。](/images/web-default-record-privacy.webp)
+![網頁版｜「預設紀錄權限」有三個選項。選「公開(隱藏地圖)」時，其他人看不到路線。](/images/web-default-record-privacy.webp)
 
 ## 修改已經存好的某一筆
 
@@ -27,9 +27,9 @@ kind: "article"
 2. 點「紀錄權限」，依名稱選擇公開範圍。選好後點編輯頁右上角的綠色勾號儲存。若只要限制公開範圍，保留上方的[紀錄類型](F69.md)即可。
 3. 重開這筆紀錄的編輯畫面，核對權限。調整預設值不會一起更改舊紀錄。
 
-![iPhone 版（示例紀錄）｜編輯單筆跑步的「紀錄權限」，這裡只改這一筆。](/images/ios-edit-privacy.webp)
+![iPhone 版｜編輯單筆跑步的「紀錄權限」，這裡只改這一筆。](/images/ios-edit-privacy.webp)
 
-![iPhone 版（示例紀錄）｜選完權限後，點「編輯紀錄」右上角的綠色勾號儲存。](/images/ios-edit-save.webp)
+![iPhone 版｜選完權限後，點「編輯紀錄」右上角的綠色勾號儲存。](/images/ios-edit-save.webp)
 
 同一場比賽還有游泳、自行車或轉換區嗎？請[逐段檢查隱私權](Multisport.md)，以免漏掉其他段的路線。
 

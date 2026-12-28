@@ -14,17 +14,17 @@ kind: "article"
 3. 核對「距離」和「日期」。如果剛才在看單一距離的排名，特別注意表單帶入的距離。
 4. 確認三個欄位都正確後，按畫面下方的「確認」。
 
-![iPhone 模擬範例，轉輪選好 5 分鐘後，點右上方勾號回到表單。](/images/ios-best-time.webp)
+![iPhone 版｜轉輪選好 5 分鐘後，點右上方勾號回到表單。](/images/ios-best-time.webp)
 
-![iPhone 模擬範例，1 公里用時 5 分鐘。下方「確認」會送出成績。](/images/ios-best-add.webp)
+![iPhone 版｜1 公里用時 5 分鐘。下方「確認」會送出成績。](/images/ios-best-add.webp)
 
-![Android 模擬範例，從 5 公里排名按「＋」，表單帶入 5 公里，時間仍待填寫。](/images/android-best-add.webp "xywh=0,142,1080,650")
+![Android 版｜從 5 公里排名按「＋」，表單帶入 5 公里，時間仍待填寫。](/images/android-best-add.webp "xywh=0,142,1080,650")
 
 ## 在網站新增
 
 登入[最佳成績](https://www.runningquotient.com/personal-best/index)，點「手動新增最佳成績」。選距離，填入時、分、秒和日期，再按「儲存最佳成績」。網站秒數可填到小數點後兩位，日期範圍從 2003 年 1 月 1 日至台北時間今天。
 
-![網站模擬範例，5 公里跑了 24 分 15.50 秒，時、分、秒分別填 0、24、15.50。](/images/demo-best-create.webp)
+![網頁版｜5 公里跑了 24 分 15.50 秒，時、分、秒分別填 0、24、15.50。](/images/demo-best-create.webp)
 
 ## 輸入錯了怎麼辦？
 

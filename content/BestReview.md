@@ -13,9 +13,9 @@ kind: "article"
 2. 點想核對的那一列，查看時間、距離、日期及「紀錄來源」。如果有原始活動連結，可開啟活動，確認那一段確實是自己跑出的成績。
 3. 返回「待確認成績」，依該筆顯示的按鈕處理。**按「確認」會送出決定**，想先看明細請點成績列。
 
-![iPhone 模擬範例，中間一筆顯示「等待核對」，只有刪除選項，另外兩筆可以確認或修改。](/images/ios-best-pending.webp)
+![iPhone 版｜中間一筆顯示「等待核對」，只有刪除選項，另外兩筆可以確認或修改。](/images/ios-best-pending.webp)
 
-![Android 模擬範例，點進成績可查看日期、距離與紀錄來源。](/images/android-best-source.webp "xywh=0,142,1080,978")
+![Android 版｜點進成績可查看日期、距離與紀錄來源。](/images/android-best-source.webp "xywh=0,142,1080,978")
 
 ## 依畫面決定下一步
 
@@ -27,7 +27,7 @@ kind: "article"
 
 到[最佳成績](https://www.runningquotient.com/personal-best/index)選擇距離，往下找「待處理成績」。先看原因和原始運動紀錄。若選「修改成績」，按下「儲存並確認」時也會一併確認這筆成績。
 
-![網站模擬範例，待處理成績列出待確認原因，以及確認、修改、排除等操作。](/images/demo-best-review.webp)
+![網頁版｜待處理成績列出待確認原因，以及確認、修改、排除等操作。](/images/demo-best-review.webp)
 
 ## 沒有待確認提示，但成績沒出現
 
