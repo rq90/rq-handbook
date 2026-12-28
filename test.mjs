@@ -42,7 +42,7 @@ try{
   const watchSteps=['android-sync','ios-watch-entry','ios-watch-linked','ios-watch-list','ios-watch-settings']
   const nativeSteps={
     2:['android-advanced-analysis','web-lap-selection'],
-    12:['ios-period-runlevel','demo-history'],
+    12:['ios-period-runlevel','web-runlevel-history'],
     14:['ios-period-fitness','android-period-fitness'],
     20:['ios-period-compare','android-tech-compare'],
     F67:['android-period-fitness','ios-period-fitness'],
