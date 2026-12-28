@@ -46,6 +46,7 @@ kind: "hub"
 - [臺北馬和萬金石怎麼查路線和補給？](RaceSimulator.md)
 - [萬金石全馬的「瀏覽賽道」和「開始模擬」有什麼差別？](RaceSimulator.md)
 - [模擬成績榜需要登入才能看嗎？榜上會顯示哪個名字？](RaceSimulator.md)
+- [怎麼退出模擬成績榜？個人紀錄還會保留嗎？](RaceSimulator.md)
 - [為什麼跑過比賽，模擬成績卻沒改變？](RaceSimulator.md)
 
 - [開立課表](23.md)

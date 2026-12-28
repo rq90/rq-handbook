@@ -61,7 +61,7 @@ kind: "hub"
 - [請自己的 AI 助理排課表、配對紀錄、看完成統計](MemberMcp.md)
 - [其他白金會員功能](25.md)
 - [點「練習」後出現登入提示怎麼辦？](RaceSimulator.md)
-- [開跑前，怎麼選擇要不要參加模擬成績榜？](RaceSimulator.md)
+- [怎麼參加模擬成績榜、查看「我的公開最佳」或退出榜單？](RaceSimulator.md)
 - [如何試跑萬金石全馬？模擬器如何參考過去的成績？](RaceSimulator.md)
 - [新增與編輯跑鞋](26.md)
 - [有氧基礎檢測](27.md)
