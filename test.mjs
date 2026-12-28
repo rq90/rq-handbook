@@ -350,7 +350,7 @@ try{
     ['補登里程','ManualRun'],['手動新增跑步紀錄','ManualRun'],['手動輸入距離','ManualRun'],
     ['iPhone 恢復購買','F40'],['Android 還原購買','F41'],['Google Play 恢復購買','F41'],
     ['Apple Watch 補傳','F57'],['Apple Health 停止同步','F58'],['Apple Watch 同步課表',24],
-    ['鐵人三項','Multisport'],['複合 FIT','Multisport'],['週期化計畫 配速','PlanPace'],['AI 分析用量','KuofengUsage'],['AI用量','KuofengUsage'],
+    ['鐵人三項','Multisport'],['複合 FIT','Multisport'],['週期化計畫 配速','PlanPace'],['更新跑力','PlanCoachRunlevel'],['重排課表 教練','PlanCoachRunlevel'],['AI 分析用量','KuofengUsage'],['AI用量','KuofengUsage'],
     ['隱藏地圖','RecordPrivacy'],['預設紀錄權限','RecordPrivacy'],['公里改成英里','DistanceUnit'],
     ['取消群組自動傳送課表','F88'],['群組課表傳到手錶','F88'],['複製群組課表','F91'],
     ['COROS 課表','N68'],['高馳以前的紀錄','F56'],['佳明重新授權','F53'],['手錶課表按了略過','F107'],

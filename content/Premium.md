@@ -87,3 +87,4 @@ kind: "hub"
 
 - [查看 AI 分析用量與本期使用期間](KuofengUsage.md)
 - [核對賽事訓練課表的配速與趟數](PlanPace.md)
+- [教練更新訓練跑力後，哪些課表會重排？](PlanCoachRunlevel.md)

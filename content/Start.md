@@ -41,4 +41,4 @@ kind: "hub"
 
 ## 已使用徐國峰 × AI 教練服務
 
-想核對這一期還能不能分析，請看[如何查看 AI 用量](KuofengUsage.md)。賽事訓練的課表和以前略有不同時，可以查看[配速和趟數為什麼改變](PlanPace.md)。
+想核對這一期還能不能分析，請看[如何查看 AI 用量](KuofengUsage.md)。賽事訓練的課表和以前略有不同時，可以查看[配速和趟數為什麼改變](PlanPace.md)。如果教練調整了訓練跑力，請看[哪些週次會重排](PlanCoachRunlevel.md)。

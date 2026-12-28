@@ -43,6 +43,7 @@ kind: "hub"
 
 - [收到 AI 用量提醒，還能繼續使用嗎？](KuofengUsage.md)
 - [新排的週期化課表，配速與趟數為什麼變了？](PlanPace.md)
+- [教練更新我的訓練跑力後，課表會怎麼變？](PlanCoachRunlevel.md)
 - [準備兩場比賽，如何接續下一份計畫？](F98.md)
 
 ## 安排下一次訓練
