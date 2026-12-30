@@ -33,6 +33,7 @@ kind: "hub"
 
 - [我用哪個帳號登入？](F11.md)
 - [忘記密碼](F15.md)
+- [如何開啟兩步驟驗證？換手機怎麼辦？](TwoFactor.md)
 - [會員到期日](F8.md)
 - [升級白金會員後沒收到歡迎信](PremiumWelcome.md)
 - [已在 iPhone 購買，卻沒有套用](F40.md)
