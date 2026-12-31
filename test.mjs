@@ -6,6 +6,9 @@ import {serve} from './serve.mjs'
 const index=JSON.parse(readFileSync('dist/search.json'))
 // Keep existing bookmarks to the coaching section working as guides are added.
 assert.match(readFileSync('dist/index.html','utf8'),/<section id="group-F31">\s*<h2>教練服務<\/h2>/)
+assert.equal(index.find(p=>p.id==='McpCoach')?.group,'教練服務')
+assert.match(readFileSync('dist/coach/coach-mcp/index.html','utf8'),/class="prose">[\s\S]*?<a href="\/web\/member-mcp\/"/)
+assert.match(readFileSync('dist/web/member-mcp/index.html','utf8'),/class="prose">[\s\S]*?<a href="\/coach\/coach-mcp\/"/)
 const paths=['/',...index.map(p=>p.url),'/archive/']
 const origin='https://help.runningquotient.com'
 const cover=readFileSync('dist/index.html','utf8').match(/<meta property="og:image" content="([^"]+)">/)[1]
@@ -203,6 +206,7 @@ try{
           )) result.push('support links: '+place)
         }
         const destinations={
+          McpCoach:['mailto:support@runningquotient.com?subject='+encodeURIComponent('申請 RQ 教練 MCP'),'https://www.runningquotient.com/site/contact'],
           F7:['https://www.runningquotient.com/site/contact'],
           F5:['https://apps.apple.com/tw/developer/perpetuum-online-corp/id1056011435','https://play.google.com/store/apps/details?id=com.runningquotient.runningquotient'],
           F42:['https://play.google.com/store/account/subscriptions','https://support.google.com/googleplay/answer/9818348?hl=zh-Hant&co=GENIE.Platform%3DAndroid']
@@ -307,6 +311,7 @@ try{
     if(!hits.slice(0,3).includes(index.find(p=>p.id===id).url))errors.push([q,hits.slice(0,3)])
   }
   const scenarios = [
+    ['教練 MCP','McpCoach'],['申請 RQ 教練 MCP','McpCoach'],
     ['Strava 立即同步','F48'],['取消 Strava 同步','F51'],['COROS 紀錄連接','F50'],
     ['中斷 Garmin','F53'],['已有裝置連接','F45'],['忘記開錶','ManualRun'],
     ['更新我的公開名稱','F21'],['編輯個人簡介','N59'],['頭像框鎖住','N60'],['修改生日','N4'],['腳掌長','N103'],

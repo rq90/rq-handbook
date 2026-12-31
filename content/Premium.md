@@ -61,6 +61,7 @@ kind: "hub"
 ## 其他功能
 
 - [請自己的 AI 助理排課表、配對紀錄、看完成統計、查夜間 HRV](MemberMcp.md)
+- [教練 MCP 如何申請與授權？](McpCoach.md) 另需有效教練權限及客服開通。
 - [其他白金會員功能](25.md)
 - [怎麼循環播放一段上坡或折返？](RaceSimulator.md)
 - [點「練習」後出現登入提示怎麼辦？](RaceSimulator.md)

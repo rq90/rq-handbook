@@ -57,6 +57,8 @@ for (const [id,{slug,group,kind='article'}] of sources) {
           const target=Number(match[1]) || match[1]
           assert(sources.has(target),file+' '+href)
           child.attrSet('href',pathFor(target))
+        } else if (href.startsWith('mailto:')) {
+          assert.equal(href, 'mailto:support@runningquotient.com?subject='+encodeURIComponent('申請 RQ 教練 MCP'), file)
         } else assert(/^https:\/\//.test(href) && !href.includes('gitbook.io'),file+' '+href)
       }
       if(child.type==='image'){

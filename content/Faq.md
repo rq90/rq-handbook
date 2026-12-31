@@ -51,6 +51,7 @@ kind: "hub"
 ## 安排下一次訓練
 
 - [如何用自己的 AI 助理查課表、排課表？](MemberMcp.md)
+- [教練如何申請 MCP，讓自己的 AI 助理協助管理學員？](McpCoach.md)
 - [模擬開跑後可以關掉網頁嗎？怎麼回去接著看？](RaceSimulator.md)
 - [錯過衝線，怎麼重播最後 30 秒？](RaceSimulator.md)
 - [東京馬、臺北馬和萬金石怎麼查路線和補給？](RaceSimulator.md)

@@ -37,6 +37,8 @@ kind: "hub"
 
 [連接 AI 助理，先查看這週的課表](MemberMcp.md)。
 
+要幫學員排課表的教練，請另看[申請及連接教練 MCP](McpCoach.md)。
+
 ## 剛升級白金會員
 
 已開通就能直接看[白金會員功能手冊](Premium.md)。如果[沒收到歡迎信](PremiumWelcome.md)，先核對會員資格和收信設定。
