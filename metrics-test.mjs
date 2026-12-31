@@ -23,7 +23,7 @@ try {
   const events=async key=>(await ledger()).filter(x=>x[0]==='event'&&x[1]===key)
   // Exercise real activation without opening a mail client or submitting anything.
   await page.addInitScript(()=>document.addEventListener('click',e=>{
-    if (e.target.closest('[data-support] a, header .entry')) e.preventDefault()
+    if (e.target.closest('[data-support] a, header .entry, .prose a[href^="mailto:"], .prose a[href="https://www.runningquotient.com/site/contact"]')) e.preventDefault()
   },true))
   const contact=async (placement,article_id,enabled=true)=>{
     const links=page.locator(`[data-support="${placement}"] a`)
@@ -36,6 +36,15 @@ try {
       ['form','email'].map(method=>({article_id,placement,method,send_to:'G-XYYQWZGX3C'})):[])
     assert.equal((await events('help_handoff')).length,0)
   }
+  const coachUrl=host+'/coach/coach-mcp/'
+  const coachContacts=async ()=>{
+    await page.locator('.prose a[href^="mailto:"]').press('Enter')
+    await page.locator('.prose a[href="https://www.runningquotient.com/site/contact"]').click()
+  }
+  await page.goto(coachUrl)
+  await coachContacts()
+  assert.deepEqual(await ledger(),[])
+  assert.deepEqual(requests,[])
   await page.goto(host+'/?q=Garmin')
   await page.locator('#matches a').first().waitFor()
   assert.equal(page.url(),host+'/')
@@ -46,6 +55,11 @@ try {
   await page.reload()
   await contact('footer','Home',false)
   assert.deepEqual(requests,[])
+  await page.goto(coachUrl)
+  await coachContacts()
+  assert.deepEqual(await ledger(),[])
+  assert.deepEqual(requests,[])
+  await page.goto(host+'/')
   await page.locator('.privacy').click()
   await page.locator('.consent [value=yes]').click()
   await page.waitForFunction(()=>window.dataLayer?.length>=4)
@@ -88,6 +102,18 @@ try {
   await page.getByText('沒有符合的文章').waitFor()
   await contact('no_results',article)
   assert(!/private-value|mailto:|support@/.test(JSON.stringify(await ledger())))
+  await page.goto(coachUrl+'?q=private-coach-query')
+  await page.keyboard.press('Escape')
+  assert.equal(page.url(),coachUrl)
+  assert.equal((await ledger()).find(e=>e[0]==='config')[2].page_location,coachUrl)
+  assert.equal((await events('page_view')).length,1)
+  const coachEvent={article_id:'McpCoach',send_to:'G-XYYQWZGX3C'}
+  assert.deepEqual((await events('help_article')).map(e=>e[2]),[coachEvent])
+  await coachContacts()
+  assert.deepEqual((await events('help_contact')).map(e=>e[2]),
+    ['email','form'].map(method=>({...coachEvent,placement:'inline',method})))
+  assert.equal((await events('help_handoff')).length,0)
+  assert(!/private-coach-query|mailto:|support@|subject=|申請 RQ 教練 MCP/.test(JSON.stringify(await ledger())))
   await page.goto(host+'/archive/')
   await contact('footer','Archive',false)
   assert.deepEqual(await ledger(),[])

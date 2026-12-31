@@ -60,6 +60,9 @@ for (const [id,{slug,group,kind='article'}] of sources) {
         } else if (href.startsWith('mailto:')) {
           assert.equal(href, 'mailto:support@runningquotient.com?subject='+encodeURIComponent('申請 RQ 教練 MCP'), file)
         } else assert(/^https:\/\//.test(href) && !href.includes('gitbook.io'),file+' '+href)
+        if (id==='McpCoach' && (href.startsWith('mailto:') || href==='https://www.runningquotient.com/site/contact')) {
+          child.attrSet('data-support','inline')
+        }
       }
       if(child.type==='image'){
         const src=child.attrGet('src')
