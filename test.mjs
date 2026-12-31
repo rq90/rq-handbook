@@ -154,7 +154,7 @@ try{
     N22:['ios-discguide-news','android-discguide-articles','android-discguide-courses'],
     F28:['demo-billing-actions'], F30:['demo-billing-actions'],
     F33:['demo-invoice-phone','demo-invoice-company'],
-    N21:['web-year-entry','demo-year-month'],
+    N21:['web-year-entry','demo-year-month','web-year-tag-picker'],
     N32:['ios-month-note','android-month-note'],
     GroupOwner:['demo-group-admin'],
     F24:['demo-best-year','android-best-years'],
