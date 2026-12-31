@@ -24,6 +24,7 @@ kind: "hub"
 - [只記得大概日期，怎麼找一筆跑步？](RecordFilter.md)
 - [找不到年度總覽](N21.md)
 - [沒有即時跑力](F65.md)
+- [為什麼沒有起跑天氣？](02.md)
 - [心率資料不完整](F72.md)
 - [不想公開跑步路線](RecordPrivacy.md)
 - [鐵人三項如何只隱藏其中一段？](Multisport.md)
