@@ -64,7 +64,7 @@ try{
     N47:['android-workout-quick'],
     N49:['ios-tests'],
     N51:['ios-tests','web-race-estimate'],
-    N54:['ios-posture-tips','ios-posture-import','android-posture-upload','demo-posture-web'],
+    N54:['ios-posture-tips','ios-posture-import','ios-form-camera-compare-entry','ios-form-camera-compare-picker','ios-form-camera-compare-split','ios-form-camera-compare-flip','ios-form-camera-compare-aligned','ios-form-camera-compare-overlay','android-posture-upload','demo-posture-web'],
     N52:['ios-tests'],
     N53:['ios-tools-more'],
     N56:['ios-tools-more'],
