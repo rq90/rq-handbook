@@ -235,6 +235,7 @@ article { max-width: 72ch; min-width: 0; margin: 0 auto; width: 100%; font-size:
 .prose th:first-child:nth-last-child(3) { width: 28% }
 .prose thead { position: sticky; top: var(--header); z-index: 1 }
 .prose td a { scroll-margin-top: 64px }
+.prose td:has(> a[href^="https://race.runningquotient.com/course?"]) { white-space: nowrap }
 .prose th, .prose td { padding: .75em; vertical-align: top; text-align: left; border-bottom: 1px solid var(--line) }
 .prose th { background: var(--pale); color: var(--dark) }
 .prose figure { margin: 1.5em 0 }
