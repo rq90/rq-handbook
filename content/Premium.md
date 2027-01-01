@@ -66,7 +66,7 @@ kind: "hub"
 - [怎麼循環播放一段上坡或折返？](RaceSimulator.md)
 - [點「練習」後出現登入提示怎麼辦？](RaceSimulator.md)
 - [怎麼參加模擬成績榜、查看「我的公開最佳」或退出榜單？](RaceSimulator.md)
-- [如何試跑東京馬或萬金石全馬？模擬器如何參考過去的成績？](RaceSimulator.md)
+- [怎麼用自己的跑力模擬比賽？過去的成績會影響結果嗎？](RaceSimulator.md)
 - [新增與編輯跑鞋](26.md)
 - [有氧基礎檢測](27.md)
 - [建立群組與邀請跑友](29.md)

@@ -12,6 +12,12 @@ const origin = 'https://help.runningquotient.com'
 const groups = [[1,'會員權益'],[8,'單筆紀錄'],[13,'跑力'],[19,'體能'],[20,'技術'],[24,'訓練計畫'],[30,'其他功能'],[Infinity,'訓練應用']]
 const md = new MarkdownIt({html:false})
 const pages = []
+// 保留既有章節書籤，目錄與搜尋只顯示新標題。
+const raceBookmarks = new Map([
+  ['在哪裡查賽事簡章和路線圖？', '東京馬的關門時間和補給站是用哪一年的資料'],
+  ['怎麼跳到指定路段、查看賽道全覽？', '怎麼找到萬金石的石門折返點'],
+  ['瀏覽時怎麼查補給站？', '東京馬-臺北馬和萬金石怎麼查補給'],
+])
 // Numeric IDs and paths are stable, including the retired slot.
 const sources = new Map(routes.flatMap((route,i)=>route===null?[]:[
   [i+1,{slug:route,group:groups.find(([last])=>i+1<=last)[1]}]
@@ -46,6 +52,13 @@ for (const [id,{slug,group,kind='article'}] of sources) {
       assert(!headings.some(h=>h.id===key) && key,file)
       tok.attrSet('id',key)
       headings.push({id:key,text})
+      const bookmark = id === 'RaceSimulator' && raceBookmarks.get(text)
+      if (bookmark) {
+        const alias = new tok.constructor('span_open','span',1)
+        alias.attrSet('id',bookmark)
+        tokens[n+1].children.unshift(alias)
+        tokens[n+1].children.push(new tok.constructor('span_close','span',-1))
+      }
     }
     if(tok.type!=='inline') continue
     for (const child of tok.children) {
