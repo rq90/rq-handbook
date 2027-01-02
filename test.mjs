@@ -135,7 +135,7 @@ try{
     F98:['web-plan-history-entry','demo-coachguide-plan-free'],
     PlanPace:['web-plan-history'],
     KuofengUsage:['demo-ai-analysis-usage'],
-    Multisport:['demo-sport-segment-privacy'],
+    Multisport:['demo-sport-race-list','demo-sport-race-pinned','demo-sport-race-legs','demo-sport-race-type','demo-sport-race-transition','demo-sport-segment-privacy','demo-sport-race-about'],
     F78:[],
     F79:['ios-groupguide-list','android-groupguide-visitor','android-groupguide-review'],
     F82:['ios-groupguide-admin','android-groupguide-admin','ios-groupguide-cover','android-groupguide-edit'],

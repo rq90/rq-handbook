@@ -27,7 +27,7 @@ kind: "hub"
 - [為什麼沒有起跑天氣？](02.md)
 - [心率資料不完整](F72.md)
 - [不想公開跑步路線](RecordPrivacy.md)
-- [鐵人三項如何只隱藏其中一段？](Multisport.md)
+- [鐵人三項如何配對賽事、只隱藏其中一段？](Multisport.md)
 - [切換公里或英里](DistanceUnit.md)
 
 ## 帳號與訂閱
