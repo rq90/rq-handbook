@@ -19,6 +19,7 @@ kind: "hub"
 - [從 Apple 健康重新上傳一筆](F57.md)
 - [忘記開錶，手動補登跑步](ManualRun.md)
 - [手錶沒有收到課表](F112.md)
+- [跑步足跡怎麼切換效果、下載影片？為什麼只有 3 筆？](Footprints.md)
 - [最佳成績待確認或等待核對](BestReview.md)
 - [近一年與歷史最佳成績不同](F24.md)
 - [只記得大概日期，怎麼找一筆跑步？](RecordFilter.md)
